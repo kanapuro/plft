@@ -1,3 +1,7 @@
+> **Archived, no longer maintained**
+>
+> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. i haven't tested it on the latest game patches.
+
 # Porting Lib Fluid Tracer
 
 I made this to track down crashes involving [Porting Lib](https://modrinth.com/mod/porting_lib) by [Fabricators of Create](https://github.com/Fabricators-of-Create/Porting-Lib). Modrinth credits alphamode and tropheusj.
