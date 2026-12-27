@@ -1,5 +1,7 @@
 # Porting Lib Fluid Tracer
 
+I made this to track down crashes involving [Porting Lib](https://modrinth.com/mod/porting_lib) by [Fabricators of Create](https://github.com/Fabricators-of-Create/Porting-Lib). Modrinth credits alphamode and tropheusj.
+
 When a Fabric pack crashes during fluid registration, the stack in the crash report can end in Porting Lib. This mod prints the stack earlier, when a flowing fluid finishes construction. Look for the first caller from another mod in each trace.
 
 ## History
