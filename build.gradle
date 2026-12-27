@@ -1,0 +1,30 @@
+plugins { id 'java' }
+group = 'attdebug'
+version = '1.0.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+repositories { maven { url = 'https://maven.fabricmc.net/' } }
+dependencies {
+    compileOnly('net.fabricmc:fabric-loader:0.19.5') { transitive = false }
+    compileOnly('net.fabricmc:sponge-mixin:0.17.4+mixin.0.8.7') { transitive = false }
+}
+compileJava.options.release = 17
+processResources {
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+jar {
+    archiveBaseName = 'attdebug-fluids-trace'
+    from('LICENSE') { into 'META-INF' }
+}
+
+sourceSets {
+    smoke {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += compileClasspath + sourceSets.main.runtimeClasspath
+    }
+}
+tasks.register('smoke', JavaExec) {
+    dependsOn smokeClasses
+    classpath = sourceSets.smoke.runtimeClasspath
+    mainClass = 'attdebug.TraceSmoke'
+}
+check.dependsOn smoke

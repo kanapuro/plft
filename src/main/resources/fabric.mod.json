@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "attdebug",
+  "version": "${version}",
+  "name": "Porting Lib Fluid Tracer",
+  "description": "Prints the call stack when Porting Lib constructs a flowing fluid.",
+  "authors": ["kanapuro"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "attdebug.PortingLibFluidsTraceMod"
+    ]
+  },
+  "mixins": [
+    "attdebug.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "1.20.1"
+  }
+}

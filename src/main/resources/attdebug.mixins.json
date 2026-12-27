@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "attdebug.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "priority": 10000,
+  "mixins": [
+    "ForgeFlowingFluidMixin",
+    "BaseFlowingFluidMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
